@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  padding: 40px;
+  transition: 0.3s;
+}
+
+header {
+  text-align: center;
+}
+
+span {
+  color: #38bdf8;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+section {
+  margin-top: 50px;
+}
+
+.project {
+  background: #111827;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+  background: #1e293b;
+}
+
+#darkToggle {
+  margin-left: 10px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 30px;
+  background: green;
+  padding: 10px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+}
